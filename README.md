@@ -8,11 +8,7 @@
 
 <br>
 
-<a href="mailto:mpofuoliver1109@gmail.com"><img alt="Email Oliver" src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white"></a> <a href="https://www.linkedin.com/in/olivermpofu/"><img alt="Oliver on LinkedIn" src="https://img.shields.io/badge/LinkedIn-4338CA?style=for-the-badge&logo=linkedin&logoColor=white"></a> <a href="https://github.com/MpofuO?tab=repositories"><img alt="Oliver's public repositories" src="https://img.shields.io/badge/Repositories-1E293B?style=for-the-badge&logo=github&logoColor=white"></a>
-
-<!-- TODO(Oliver): uncomment and set the URL when the portfolio is live -->
-
-<!-- <a href="https://YOUR-PORTFOLIO-URL"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-B45309?style=for-the-badge"></a> -->
+<a href="mailto:mpofuoliver1109@gmail.com"><img alt="Email Oliver" src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white"></a> <a href="https://www.linkedin.com/in/olivermpofu/"><img alt="Oliver on LinkedIn" src="https://img.shields.io/badge/LinkedIn-4338CA?style=for-the-badge&logo=linkedin&logoColor=white"></a> <a href="https://github.com/MpofuO?tab=repositories"><img alt="Oliver's public repositories" src="https://img.shields.io/badge/Repositories-1E293B?style=for-the-badge&logo=github&logoColor=white"></a> <a href="https://salmon-smoke-06b550c10.3.azurestaticapps.net/"><img alt="Oliver's portfolio" src="https://img.shields.io/badge/Portfolio-B45309?style=for-the-badge"></a>
 
 </div>
 
@@ -20,20 +16,19 @@
 
 ## 👋 About
 
-I like building software end to end: databases that hold data correctly, APIs with clear rules, and interfaces people can use. I build practical software for problems I see around me, from finding your way around campus to reading a timetable. I practise problem solving in C# and write down what I get wrong, because the mistakes teach me the most. I'm aiming for a graduate software developer role in 2027.
+I like building software end to end: databases that hold data correctly, APIs with clear rules, and interfaces people can use. I build practical software for problems I see around me, from finding your way around campus to reading a timetable. I practise problem solving in C# and write down what I get wrong, because the mistakes teach me the most. I'm aiming for a graduate software developer role in 2027. I also assist with eye-tracking research at my university, and I plan to continue into research.
 
-<!-- TODO(Oliver): uncomment and set the URL when the portfolio is live -->
-
-<!-- More about my work: \[portfolio](https://YOUR-PORTFOLIO-URL). -->
+More about my work: [portfolio](https://salmon-smoke-06b550c10.3.azurestaticapps.net/).
 
 ## 🧭 Snapshot
 
 |  |  |
 | --- | --- |
 | 🎓 **Studying** | BScIT in Computer Science and Mathematics; now CS Honours, University of the Free State |
+| **Next** | Accepted as a Master's candidate for 2027, with formal confirmation pending my degree being finalised |
 | 🧱 **Core stack** | C#, .NET, ASP.NET Core, Entity Framework Core, SQL Server, Angular, TypeScript |
-| ➕ **Also** | MonoGame, Blazor, algorithms and data structures |
-| 💼 **Experience** | Student assistant in the UFS CSI Department; CS tutor |
+| ➕ **Also** | Algorithms and data structures |
+| 💼 **Experience** | Student assistant and research assistant, Department of Computer Science and Informatics, UFS |
 | 🥇 **Recognition** | 1st place, Beat the Banker Hackathon (Standard Bank, BBD and ITSA at UFS, 2026), as part of a team |
 | 📍 **Availability** | Open to graduate and junior roles in 2027: on-site, relocation and remote |
 
@@ -81,25 +76,21 @@ A fintech prototype helping informal township businesses build a digital trade r
 | Project | Status | What it is |
 | --- | --- | --- |
 | [**Tournament Manager**](https://github.com/MpofuO/TournamentManagement) | ![In progress](https://img.shields.io/badge/In_progress-1D4ED8?style=flat-square) | A football tournament manager for one organiser, intended to handle shared teams, round-robin fixtures, match dates, results and live standings. The API is underway and the Angular front end comes next. |
-| **bongo4students API migration** | ![In progress](https://img.shields.io/badge/In_progress-1D4ED8?style=flat-square) | Moving it to an ASP.NET Core API and MVC front end so a mobile app can reuse the same API. |
-| **.NET MAUI app for bongo4students** | ![Planned](https://img.shields.io/badge/Planned-475569?style=flat-square) | A mobile app that uses that API. |
+| **bongo4students API migration** | ![In progress](https://img.shields.io/badge/In_progress-1D4ED8?style=flat-square) | Moving it to an ASP.NET Core API and MVC front end so a mobile app can reuse the same API. The API is due by 25 December 2026 and the front end by mid-January 2027. |
+| **.NET MAUI app for bongo4students** | ![Planned](https://img.shields.io/badge/Planned-475569?style=flat-square) | A mobile app that uses that API, targeted for February 2027. |
 | **Graph Algorithm Visualiser** | ![Planned](https://img.shields.io/badge/Planned-475569?style=flat-square) | Blazor app that runs BFS and DFS step by step. |
 | **Angular Game Hub** | ![Planned](https://img.shields.io/badge/Planned-475569?style=flat-square) | Small games built in Angular. |
 | **MonoGame game** | ![Planned](https://img.shields.io/badge/Planned-475569?style=flat-square) | A small, complete game. |
 
-I also built several small C# games in MonoGame for an Advanced Programming module.
-
 ## 🎯 Currently
 
+- Migrating bongo4students to an API, with the API due by 25 December 2026 and the front end by mid-January 2027
 - Building the Tournament Manager API
-- Migrating bongo4students to an API
-- Building my portfolio site
+- Finishing my portfolio site
 
 ## 🧰 Tech
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=flat-square) ![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square) ![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square) ![Entity Framework Core](https://img.shields.io/badge/EF_Core-512BD4?style=flat-square) ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square)
-
-**Learning:** ![.NET MAUI](https://img.shields.io/badge/.NET_MAUI-475569?style=flat-square) ![Blazor](https://img.shields.io/badge/Blazor-475569?style=flat-square) ![MonoGame](https://img.shields.io/badge/MonoGame-475569?style=flat-square) ![Automated testing](https://img.shields.io/badge/Automated_testing-475569?style=flat-square)
 
 ---
 
