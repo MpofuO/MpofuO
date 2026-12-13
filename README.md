@@ -8,7 +8,7 @@
 
 <br>
 
-<a href="mailto:mpofuoliver1109@gmail.com"><img alt="Email Oliver" src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white"></a> <a href="https://www.linkedin.com/in/olivermpofu/"><img alt="Oliver on LinkedIn" src="https://img.shields.io/badge/LinkedIn-4338CA?style=for-the-badge&logo=linkedin&logoColor=white"></a> <a href="https://github.com/MpofuO?tab=repositories"><img alt="Oliver's public repositories" src="https://img.shields.io/badge/Repositories-1E293B?style=for-the-badge&logo=github&logoColor=white"></a> <a href="https://salmon-smoke-06b550c10.3.azurestaticapps.net/"><img alt="Oliver's portfolio" src="https://img.shields.io/badge/Portfolio-B45309?style=for-the-badge"></a>
+<a href="mailto:mpofuoliver1109@gmail.com"><img alt="Email Oliver" src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white"></a> <a href="https://www.linkedin.com/in/olivermpofu/"><img alt="Oliver on LinkedIn" src="https://img.shields.io/badge/LinkedIn-4338CA?style=for-the-badge&logo=linkedin&logoColor=white"></a> <a href="https://github.com/MpofuO?tab=repositories"><img alt="Oliver's public repositories" src="https://img.shields.io/badge/Repositories-1E293B?style=for-the-badge&logo=github&logoColor=white"></a> <a href="https://mpofuo.github.io/"><img alt="Oliver's portfolio" src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI%2BDQogIDxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE0IiBmaWxsPSIjMjU2M2ViIi8%2BDQogIDx0ZXh0IHg9IjMyIiB5PSI0MyIgZmlsbD0iI2ZmZiIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjciIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSItMSIgdGV4dC1hbmNob3I9Im1pZGRsZSI%2BT008L3RleHQ%2BDQo8L3N2Zz4="></a>
 
 </div>
 
@@ -18,7 +18,7 @@
 
 I like building software end to end: databases that hold data correctly, APIs with clear rules, and interfaces people can use. I build practical software for problems I see around me, from finding your way around campus to reading a timetable. I practise problem solving in C# and write down what I get wrong, because the mistakes teach me the most. I'm aiming for a graduate software developer role in 2027. I also assist with eye-tracking research at my university, and I plan to continue into research.
 
-More about my work: [portfolio](https://salmon-smoke-06b550c10.3.azurestaticapps.net/).
+More about my work: [portfolio](https://mpofuo.github.io/).
 
 ## 🧭 Snapshot
 
