@@ -8,7 +8,11 @@
 
 <br>
 
-<a href="mailto:mpofuoliver1109@gmail.com"><img alt="Email Oliver" src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white"></a> <a href="https://www.linkedin.com/in/olivermpofu/"><img alt="Oliver on LinkedIn" src="https://img.shields.io/badge/LinkedIn-4338CA?style=for-the-badge&logo=linkedin&logoColor=white"></a> <a href="https://github.com/MpofuO?tab=repositories"><img alt="Oliver's public repositories" src="https://img.shields.io/badge/Repositories-1E293B?style=for-the-badge&logo=github&logoColor=white"></a> <a href="https://mpofuo.github.io/"><img alt="Oliver's portfolio" src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI%2BDQogIDxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE0IiBmaWxsPSIjMjU2M2ViIi8%2BDQogIDx0ZXh0IHg9IjMyIiB5PSI0MyIgZmlsbD0iI2ZmZiIgZm9udC1mYW1pbHk9IkFyaWFsLCBIZWx2ZXRpY2EsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjciIGZvbnQtd2VpZ2h0PSI3MDAiIGxldHRlci1zcGFjaW5nPSItMSIgdGV4dC1hbmNob3I9Im1pZGRsZSI%2BT008L3RleHQ%2BDQo8L3N2Zz4="></a>
+<a href="https://olivermpofu.me/"><img alt="Oliver's portfolio" src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge"></a> <a href="mailto:mpofuoliver1109@gmail.com"><img alt="Email Oliver" src="https://img.shields.io/badge/Email-0F766E?style=for-the-badge&logo=gmail&logoColor=white"></a> <a href="https://www.linkedin.com/in/olivermpofu/"><img alt="Oliver on LinkedIn" src="https://img.shields.io/badge/LinkedIn-4338CA?style=for-the-badge&logo=linkedin&logoColor=white"></a> <a href="https://github.com/MpofuO?tab=repositories"><img alt="Oliver's public repositories" src="https://img.shields.io/badge/Repositories-1E293B?style=for-the-badge&logo=github&logoColor=white"></a>
+
+<br>
+
+<img alt="bongo4students: more than 1,000 student users" src="https://img.shields.io/badge/bongo4students-1%2C000%2B_users-0F766E?style=flat-square"> <img alt="Varsity Maps: usability score of 81.0" src="https://img.shields.io/badge/Varsity_Maps-SUS_81.0-4338CA?style=flat-square"> <img alt="Beat the Banker hackathon: 1st place" src="https://img.shields.io/badge/Beat_the_Banker-1st_place-B45309?style=flat-square">
 
 </div>
 
@@ -16,16 +20,16 @@
 
 ## 👋 About
 
-I like building software end to end: databases that hold data correctly, APIs with clear rules, and interfaces people can use. I build practical software for problems I see around me, from finding your way around campus to reading a timetable. I practise problem solving in C# and write down what I get wrong, because the mistakes teach me the most. I'm aiming for a graduate software developer role in 2027. I also assist with eye-tracking research at my university, and I plan to continue into research.
+I like building software end to end: databases that hold data correctly, APIs with clear rules, and interfaces people can use. I build practical software for problems I see around me, from finding your way around campus to reading a timetable. I practise problem solving in C# and write down what I get wrong, because the mistakes teach me the most. I'm aiming for a graduate software developer role in 2027. I also assisted with eye-tracking research at my university, and I plan to continue into research.
 
-More about my work: [portfolio](https://mpofuo.github.io/).
+**More about my work: [olivermpofu.me](https://olivermpofu.me/)**
 
 ## 🧭 Snapshot
 
 |  |  |
 | --- | --- |
 | 🎓 **Studying** | BScIT in Computer Science and Mathematics; now CS Honours, University of the Free State |
-| **Next** | Accepted as a Master's candidate for 2027, with formal confirmation pending my degree being finalised |
+| 🔭 **Next** | Accepted as a Master's candidate for 2027, with formal confirmation pending my degree being finalised |
 | 🧱 **Core stack** | C#, .NET, ASP.NET Core, Entity Framework Core, SQL Server, Angular, TypeScript |
 | ➕ **Also** | Algorithms and data structures |
 | 💼 **Experience** | Student assistant and research assistant, Department of Computer Science and Informatics, UFS |
@@ -34,7 +38,11 @@ More about my work: [portfolio](https://mpofuo.github.io/).
 
 ## 🚀 Featured projects
 
-<table> <tr> <td width="33%" valign="top">
+<table>
+<tr>
+<td width="33%" valign="top">
+
+<img src="assets/varsity-maps.svg" alt="Illustration of a campus map with a highlighted walking route" width="100%">
 
 ### Varsity Maps
 
@@ -46,7 +54,10 @@ Campus navigation where each university owns its map data, with walking, cycling
 
 [Live app](https://varsitymaps.azurewebsites.net/) · [Source](https://github.com/MpofuO/VarsityMaps)
 
-</td> <td width="33%" valign="top">
+</td>
+<td width="33%" valign="top">
+
+<img src="assets/bongo4students.svg" alt="Illustration of a weekly timetable with a PDF download" width="100%">
 
 ### bongo4students
 
@@ -56,7 +67,10 @@ Turns the timetable UFS gives students into the weekly timetable they actually u
 
 <sub>C# · ASP.NET Core MVC · SQL</sub>
 
-</td> <td width="33%" valign="top">
+</td>
+<td width="33%" valign="top">
+
+<img src="assets/kasicred.svg" alt="Illustration of a small shop, an income chart, a credit gauge and a bank" width="100%">
 
 ### KasiCred
 
@@ -66,7 +80,9 @@ A fintech prototype helping informal township businesses build a digital trade r
 
 <sub>Angular</sub>
 
-</td> </tr> </table>
+</td>
+</tr>
+</table>
 
 > [!NOTE]
 > bongo4students is offline while it moves to new hosting. It is expected back in early 2027.
@@ -86,7 +102,6 @@ A fintech prototype helping informal township businesses build a digital trade r
 
 - Migrating bongo4students to an API, with the API due by 25 December 2026 and the front end by mid-January 2027
 - Building the Tournament Manager API
-- Finishing my portfolio site
 
 ## 🧰 Tech
 
@@ -96,7 +111,7 @@ A fintech prototype helping informal township businesses build a digital trade r
 
 <div align="center">
 
-**Thanks for reading.** For opportunities or project questions, email me.
+**Thanks for reading.** For opportunities or project questions, email me or visit [olivermpofu.me](https://olivermpofu.me/).
 
 <a href="mailto:mpofuoliver1109@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email_me-0F766E?style=for-the-badge&logo=gmail&logoColor=white"></a>
 
